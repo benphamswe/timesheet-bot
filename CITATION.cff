@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Core Banking"
+abstract: "Terraform adoption for a multi-account AWS landing zone."
+type: software
+authors:
+    - family-names: "Phạm"
+      given-names: "Chiến"
+      affiliation: "Banking"
+license: MIT
+keywords:
+    - terraform
+    - aws
+    - landing zone
+    - core banking

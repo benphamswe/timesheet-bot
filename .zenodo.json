@@ -1,0 +1,13 @@
+{
+  "title": "Core Banking",
+  "description": "Terraform adoption for a multi-account AWS landing zone.",
+  "creators": [
+    {
+      "name": "Phạm, Chiến",
+      "affiliation": "Banking"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": ["terraform", "aws", "landing zone", "core banking"]
+}

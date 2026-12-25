@@ -1,0 +1,12 @@
+{
+  "editor.formatOnSave": true,
+  "[json]": {
+    "editor.formatOnSave": false
+  },
+  "[jsonc]": {
+    "editor.formatOnSave": false
+  },
+  "[jsonl]": {
+    "editor.formatOnSave": false
+  }
+}
